@@ -1,0 +1,17 @@
+# 대회 데이터와 실행 결과는 커밋하지 않음
+data/*
+!data/README.md
+runs/
+out/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.pkl
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
